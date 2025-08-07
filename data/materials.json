@@ -1,0 +1,26 @@
+{
+  "Tile Removal": {
+    "base_cost": 50,
+    "cost_per_m2": 10
+  },
+  "Plumbing (Shower)": {
+    "base_cost": 200,
+    "cost_per_m2": 0
+  },
+  "Toilet Replacement": {
+    "base_cost": 150,
+    "cost_per_m2": 0
+  },
+  "Vanity Installation": {
+    "base_cost": 100,
+    "cost_per_m2": 0
+  },
+  "Wall Painting": {
+    "base_cost": 30,
+    "cost_per_m2": 15
+  },
+  "Ceramic Tile Installation": {
+    "base_cost": 100,
+    "cost_per_m2": 25
+  }
+}

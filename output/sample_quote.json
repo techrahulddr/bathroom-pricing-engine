@@ -1,0 +1,14 @@
+{
+  "quote_id": "Q-20250807102130",
+  "project_type": "Bathroom Renovation",
+  "location": "Marseille",
+  "area_m2": 4.0,
+  "tasks": [],
+  "total_price_excl_vat": 0.0,
+  "total_price_incl_vat": 0,
+  "confidence_score": 0.7,
+  "estimated_duration_hours": 0,
+  "warnings": [
+    "Suspicious input: Small area or no tasks detected"
+  ]
+}
